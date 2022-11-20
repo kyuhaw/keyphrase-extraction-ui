@@ -1,6 +1,6 @@
 import React from 'react'
 import { useSelector } from 'react-redux'
-import Badge from './component/Badge/Badge'
+import Tag from './component/Tag/Tag'
 import { ResultKeyphraseComp } from './ResultKeyphrase.style'
 
 const ResultKeyphrase = () => {
@@ -15,9 +15,9 @@ const ResultKeyphrase = () => {
         <hr />
         <div className='badge-container'>
           {
-            keyphrase == '' ? <p>Mohon tunggu beberapa saat setelah submit untuk mendapatan hasil</p> : keyphrase?.keyphrases?.map((item, index) => {
+            keyphrase === '' ? <p>Mohon tunggu beberapa saat setelah submit untuk mendapatan hasil</p> : keyphrase?.keyphrases?.map((item, index) => {
               return (
-                <Badge key={index} data={item} />
+                <Tag key={index} data={item} />
               )
             })
           }

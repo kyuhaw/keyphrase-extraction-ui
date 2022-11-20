@@ -17,8 +17,8 @@ const trigram = `
 
 `
 
-export const BadgeComp = styled.section`
-  .badge {
+export const TagComp = styled.section`
+  .tag {
     display: flex;
     justify-content: center;
     width: auto;

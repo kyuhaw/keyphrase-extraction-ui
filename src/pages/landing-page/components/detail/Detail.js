@@ -3,8 +3,8 @@ import { useSelector } from 'react-redux'
 import { DetailComp } from './Detail.style'
 
 const Detail = () => {
-  const { dataForm, scoreKeyphrase, keyphrase } = useSelector(state => state.keyphrase)
-  const { title, abstract, golden_keyphrase } = dataForm
+  const { dataForm, scoreKeyphrase } = useSelector(state => state.keyphrase)
+  const { title, abstract } = dataForm
   const { selected_keyphrase_with_score, ranking_every_syllable } = scoreKeyphrase
   const key = ['unigram', 'bigram', 'trigam']
 

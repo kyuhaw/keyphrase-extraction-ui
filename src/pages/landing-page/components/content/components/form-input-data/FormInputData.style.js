@@ -64,6 +64,11 @@ export const FormInputDataComp = styled.section`
           cursor: pointer;
         }
       }
+      .error {
+        color: red;
+        font-size: 14px;
+        font-weight: 400;
+      }
     }
   }
 `
