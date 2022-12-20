@@ -8,7 +8,7 @@ const Header = () => {
       <div className='container'>
         <div className='logo-container'>
           <img src={logo} alt="logo" />
-          <p className='title'>Keyphrase Extraction</p>
+          <p className='title'>Keyphrase Extraction Using TextRank</p>
         </div>
       </div>
     </HeaderComp>

@@ -14,6 +14,9 @@ export const HeaderComp = styled.section`
       font-size: 23px;
       font-weight: 600;
       margin-left: 15px;
+      @media (max-width: 768px) {
+          font-size: 18px;
+      }
     }
   }
 `

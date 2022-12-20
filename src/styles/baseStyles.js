@@ -27,9 +27,6 @@ export const GlobalStyle = createGlobalStyle`
     color: #4D5B68;
     background-color: #F4F6FA;
   }
-  /* ul {
-    list-style: none;
-  } */
   a {
     color: #333;
     text-decoration: none;

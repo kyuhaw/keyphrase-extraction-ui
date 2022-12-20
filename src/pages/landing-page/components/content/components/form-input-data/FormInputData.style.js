@@ -3,9 +3,14 @@ import styled from "styled-components";
 export const FormInputDataComp = styled.section`
   .form-container {
     background-color: white;
-    width: 45vw;
+    width: 50vw;
     padding: 20px;
     margin-bottom: 30px;
+
+    @media (max-width: 768px) {
+        width: 100%;
+    }
+
     .header {
       .title {
         text-align: center;
@@ -26,8 +31,8 @@ export const FormInputDataComp = styled.section`
           width: 100%;
           max-width: 100%;
           min-width: 100%;
-          height: 150px;
-          min-height: 150px;
+          height: 250px;
+          min-height: 250px;
           padding: 10px;
           background: #F5F7FB;
           border-radius: 5px;

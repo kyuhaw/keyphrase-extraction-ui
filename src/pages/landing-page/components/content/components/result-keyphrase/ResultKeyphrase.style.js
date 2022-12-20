@@ -3,9 +3,14 @@ import styled from "styled-components";
 export const ResultKeyphraseComp = styled.section`
   .result-container {
     background-color: white;
-    width: 25vw;
+    width: 30vw;
     padding: 20px;
     text-align: center;
+
+    @media (max-width: 768px) {
+        width: 100%;
+    }
+
     .header {
       .title {
         padding: 5px;
